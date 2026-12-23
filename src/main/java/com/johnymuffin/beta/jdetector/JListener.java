@@ -3,13 +3,12 @@ package com.johnymuffin.beta.jdetector;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.johnymuffin.beta.jdetector.utils.BetaEvolutionsUtils;
-import com.legacyminecraft.poseidon.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.ChatColor;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
+import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.event.player.PlayerLoginEvent;
-import org.bukkit.event.player.PlayerPreLoginEvent;
 
 import java.io.*;
 import java.net.HttpURLConnection;
